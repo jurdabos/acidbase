@@ -1,0 +1,592 @@
+[
+  {
+    "section": "Zone P",
+    "rows": [
+      ["\u0000", "NUL (null)"],
+      ["\u0001", "SOH (start of heading)"],
+      ["\u0002", "STX (start of text)"],
+      ["\u0003", "ETX (end of text)"],
+      ["\u0004", "EOT (end of transmission)"],
+      ["\u0005", "ENQ (enquiry)"],
+      ["\u0006", "ACK (acknowledge)"],
+      ["\u0007", "BEL (bell)"],
+      ["\b", "BS (backspace)"],
+      ["\t", "HT (tab)"],
+      ["\n", "LF (line feed)"],
+      ["\u000b", "VT (vertical tab)"],
+      ["\f", "FF (form feed)"],
+      ["\r", "CR (carriage return)"],
+      ["\u000e", "SO (shift out)"],
+      ["\u000f", "SI (shift in)"],
+      ["\u0010", "DLE (data link escape)"],
+      ["\u0011", "DC1 (device control 1)"],
+      ["\u0012", "DC2 (device control 2)"],
+      ["\u0013", "DC3 (device control 3)"],
+      ["\u0014", "DC4 (device control 4)"],
+      ["\u0015", "NAK (negative ack)"],
+      ["\u0016", "SYN (synchronous idle)"],
+      ["\u0017", "ETB (end of trans. block)"],
+      ["\u0018", "CAN (cancel)"],
+      ["\u0019", "EM (end of medium)"],
+      ["\u001a", "SUB (substitute)"],
+      ["\u001b", "ESC (escape)"],
+      ["\u001c", "FS (file separator)"],
+      ["\u001d", "GS (group separator)"],
+      ["\u001e", "RS (record separator)"],
+      ["\u001f", "US (unit separator)"],
+      [" ", "SP (space)"],
+      ["!", "ASCII 33"],
+      ["\"", "ASCII 34"],
+      ["#", "ASCII 35"],
+      ["$", "ASCII 36"],
+      ["%", "ASCII 37"],
+      ["&", "ASCII 38"],
+      ["'", "ASCII 39"],
+      ["(", "ASCII 40"],
+      [")", "ASCII 41"],
+      ["*", "ASCII 42"],
+      ["+", "ASCII 43"],
+      [",", "ASCII 44"],
+      ["-", "ASCII 45"],
+      [".", "ASCII 46"],
+      ["/", "ASCII 47"],
+      ["0", "ASCII 48"],
+      ["1", "ASCII 49"],
+      ["2", "ASCII 50"],
+      ["3", "ASCII 51"],
+      ["4", "ASCII 52"],
+      ["5", "ASCII 53"],
+      ["6", "ASCII 54"],
+      ["7", "ASCII 55"],
+      ["8", "ASCII 56"],
+      ["9", "ASCII 57"],
+      [":", "ASCII 58"],
+      [";", "ASCII 59"],
+      ["<", "ASCII 60"],
+      ["=", "ASCII 61"],
+      [">", "ASCII 62"],
+      ["?", "ASCII 63"],
+      ["¿", "ES opening question mark"],
+      ["¡", "ES opening exclamation mark"],
+      ["@", "@ (at sign)"],
+      ["[", "ASCII 91"],
+      ["\\", "ASCII 92"],
+      ["]", "ASCII 93"],
+      ["^", "ASCII 94"],
+      ["_", "ASCII 95"],
+      ["`", "ASCII 96"],
+      ["{", "ASCII 123"],
+      ["|", "ASCII 124"],
+      ["}", "ASCII 125"],
+      ["~", "ASCII 126"],
+      ["\u007f", "DEL (delete)"]
+    ]
+  },
+  {
+    "section": "A",
+    "rows": [
+      ["A", ""],
+      ["a", ""],
+      ["Á/á", "HU ES VN"],
+      ["À/à", "IT VN"],
+      ["Â/â", "VN"],
+      ["Ã/ã", "VN"],
+      ["Ä/ä", "DE"],
+      ["Å/å", "DA"],
+      ["Ă/ă", "LA VN"],
+      ["Ā/ā", "LA; ZH pinyin 1st tone"],
+      ["Æ/æ", "DA LA"],
+      ["Ǎ/ǎ", "ZH pinyin 3rd tone"],
+      ["Ằ/ằ", "VN"],
+      ["Ẳ/ẳ", "VN"],
+      ["Ẵ/ẵ", "VN"],
+      ["Ắ/ắ", "VN"],
+      ["Ặ/ặ", "VN"],
+      ["Ầ/ầ", "VN"],
+      ["Ẩ/ẩ", "VN"],
+      ["Ẫ/ẫ", "VN"],
+      ["Ấ/ấ", "VN"],
+      ["Ậ/ậ", "VN"],
+      ["Α/α", "GRC"],
+      ["Ᾱ/ᾱ", "GRC long"],
+      ["Ᾰ/ᾰ", "GRC short"],
+      ["Ά/ά", "GRC"],
+      ["Ὰ/ὰ", "GRC"],
+      ["Ἀ/ἀ", "GRC smooth breathing"],
+      ["Ἁ/ἁ", "GRC rough breathing"],
+      ["ᾼ/ᾳ", "GRC iota subscript"],
+      ["א", "HBO alef"],
+      ["◌ַ", "HBO short a"],
+      ["◌ָ", "HBO long a / o"],
+      ["◌ֲ", "HBO reduced a"],
+      ["अ", "SA HI short a"],
+      ["आ", "SA HI long aa"],
+      ["◌ा", "SA HI matra aa"],
+      ["ะ", "TH short a"],
+      ["า", "TH long aa"],
+      ["◌ั", "TH changing vowel form"],
+      ["𐎠", "PEO syllabic a"],
+      ["𒀀", "HIT phonetic a (Sumero-Akkadian value)"],
+      ["𐊠", "XCR provisional (Unicode assigns sound values)"],
+      ["А/а", "RU a"],
+      ["อ", "TH o ang, initial vowel carrier (filed under A)"]
+    ]
+  },
+  {
+    "section": "B",
+    "rows": [
+      ["B", ""],
+      ["b", ""],
+      ["Β/β", "GRC"],
+      ["ב", "HBO bet"],
+      ["Б/б", "RU b"],
+      ["บ", "TH bo baimai, initial b"]
+    ]
+  },
+  {
+    "section": "C",
+    "rows": [
+      ["C", ""],
+      ["c", ""],
+      ["Ч/ч", "RU ch"],
+      ["จ", "TH cho chan, initial ch"],
+      ["ฉ", "TH cho ching, initial ch"],
+      ["ช", "TH cho chang, initial ch"],
+      ["ฌ", "TH cho choe, initial ch"]
+    ]
+  },
+  {
+    "section": "D",
+    "rows": [
+      ["D", ""],
+      ["d", ""],
+      ["Đ/đ", "VN"],
+      ["Δ/δ", "GRC"],
+      ["ד", "HBO dalet"],
+      ["Д/д", "RU d"],
+      ["ฎ", "TH do chada, initial d"],
+      ["ด", "TH do dek, initial d"]
+    ]
+  },
+  {
+    "section": "E",
+    "rows": [
+      ["E", ""],
+      ["e", ""],
+      ["É/é", "HU IT ES VN"],
+      ["È/è", "IT VN"],
+      ["Ê/ê", "VN"],
+      ["Ē/ē", "LA"],
+      ["Ĕ/ĕ", "LA"],
+      ["Ě/ě", "ZH pinyin 3rd tone"],
+      ["Ẻ/ẻ", "VN"],
+      ["Ẽ/ẽ", "VN"],
+      ["Ẹ/ẹ", "VN"],
+      ["Ề/ề", "VN"],
+      ["Ể/ể", "VN"],
+      ["Ễ/ễ", "VN"],
+      ["Ế/ế", "VN"],
+      ["Ệ/ệ", "VN"],
+      ["Ε/ε", "GRC"],
+      ["Έ/έ", "GRC"],
+      ["Ὲ/ὲ", "GRC"],
+      ["Ἐ/ἐ", "GRC"],
+      ["Ἑ/ἑ", "GRC"],
+      ["Η/η", "GRC long e"],
+      ["Ή/ή", "GRC"],
+      ["Ὴ/ὴ", "GRC"],
+      ["ῌ/ῃ", "GRC iota subscript"],
+      ["Ἠ/ἠ", "GRC"],
+      ["Ἡ/ἡ", "GRC"],
+      ["ה", "HBO he"],
+      ["◌ֵ", "HBO long e"],
+      ["◌ֶ", "HBO short e"],
+      ["◌ְ", "HBO neutral vowel"],
+      ["ח", "HBO het (kh)"],
+      ["ए", "SA HI e"],
+      ["◌े", "SA HI matra e"],
+      ["ऐ", "SA HI ai"],
+      ["◌ै", "SA HI matra ai"],
+      ["เ", "TH e"],
+      ["แ", "TH ae"],
+      ["ใ", "TH ai (in syllable-final position)"],
+      ["ไ", "TH ai (loanwords)"],
+      ["𒂍", "HIT phonetic e"],
+      ["", "PEO has no independent e sign (uses i sign)"],
+      ["Е/е", "RU e"],
+      ["Ё/ё", "RU ë"],
+      ["Э/э", "RU ė"]
+    ]
+  },
+  {
+    "section": "F",
+    "rows": [
+      ["F", ""],
+      ["f", ""],
+      ["Φ/φ", "GRC (ph; ModGk f)"],
+      ["Ф/ф", "RU f"],
+      ["ฝ", "TH fo fa, initial f"],
+      ["ฟ", "TH fo fan, initial f"]
+    ]
+  },
+  {
+    "section": "G",
+    "rows": [
+      ["G", ""],
+      ["g", ""],
+      ["Γ/γ", "GRC"],
+      ["ג", "HBO gimel"],
+      ["Г/г", "RU g"]
+    ]
+  },
+  {
+    "section": "H",
+    "rows": [
+      ["H", ""],
+      ["h", ""],
+      ["Χ/χ", "GRC (kh; ModGk x)"],
+      ["ה", "HBO he (h)"],
+      ["ः", "SA HI final h"],
+      ["ห", "TH ho hip, initial h"],
+      ["ฮ", "TH ho nokhuk, initial h"]
+    ]
+  },
+  {
+    "section": "I",
+    "rows": [
+      ["I", ""],
+      ["i", ""],
+      ["Í/í", "HU IT ES VN"],
+      ["Ì/ì", "IT VN"],
+      ["Î/î", "IT (on i)"],
+      ["Ī/ī", "LA; ZH 1st tone"],
+      ["Ĭ/ĭ", "LA"],
+      ["Ǐ/ǐ", "ZH 3rd tone"],
+      ["Ι/ι", "GRC"],
+      ["Ῐ/ῐ", "GRC short"],
+      ["Ῑ/ῑ", "GRC long"],
+      ["Ί/ί", "GRC"],
+      ["Ὶ/ὶ", "GRC"],
+      ["Ἰ/ἰ", "GRC"],
+      ["Ἱ/ἱ", "GRC"],
+      ["י", "HBO yod (y)"],
+      ["◌ִ", "HBO i"],
+      ["इ", "SA HI i"],
+      ["ई", "SA HI ii"],
+      ["◌ि", "SA HI matra i"],
+      ["◌ी", "SA HI matra ii"],
+      ["◌ิ", "TH i"],
+      ["◌ี", "TH ii"],
+      ["𐎡", "PEO syllabic i"],
+      ["𒄿", "HIT phonetic i"],
+      ["И/и", "RU i"],
+      ["Й/й", "RU ĭ"],
+      ["Ю/ю", "RU i͡u"],
+      ["Я/я", "RU i͡a"]
+    ]
+  },
+  {
+    "section": "J",
+    "rows": [
+      ["J", ""],
+      ["j", ""]
+    ]
+  },
+  {
+    "section": "K",
+    "rows": [
+      ["K", ""],
+      ["k", ""],
+      ["Κ/κ", "GRC"],
+      ["כ", "HBO kaf"],
+      ["ך", "HBO final kaf"],
+      ["К/к", "RU k"],
+      ["Х/х", "RU kh"],
+      ["ก", "TH ko kai, initial k"],
+      ["ข", "TH kho khai, initial kh"],
+      ["ฃ", "TH kho khuat, initial kh (obsolete)"],
+      ["ค", "TH kho khwai, initial kh"],
+      ["ฅ", "TH kho khon, initial kh (obsolete)"],
+      ["ฆ", "TH kho rakhang, initial kh"]
+    ]
+  },
+  {
+    "section": "L",
+    "rows": [
+      ["L", ""],
+      ["l", ""],
+      ["Λ/λ", "GRC"],
+      ["ל", "HBO lamed"],
+      ["Л/л", "RU l"],
+      ["ล", "TH lo ling, initial l"],
+      ["ฬ", "TH lo chula, initial l"]
+    ]
+  },
+  {
+    "section": "M",
+    "rows": [
+      ["M", ""],
+      ["m", ""],
+      ["Μ/μ", "GRC"],
+      ["מ", "HBO mem"],
+      ["ם", "HBO final mem"],
+      ["◌ं", "SA HI nasal m"],
+      ["М/м", "RU m"],
+      ["ม", "TH mo ma, initial m"]
+    ]
+  },
+  {
+    "section": "N",
+    "rows": [
+      ["N", ""],
+      ["n", ""],
+      ["Ñ/ñ", "ES"],
+      ["Ν/ν", "GRC"],
+      ["נ", "HBO nun"],
+      ["ן", "HBO final nun"],
+      ["Н/н", "RU n"],
+      ["ง", "TH ngo ngu, initial ng"],
+      ["ณ", "TH no nen, initial n"],
+      ["น", "TH no nu, initial n"]
+    ]
+  },
+  {
+    "section": "O",
+    "rows": [
+      ["O", ""],
+      ["o", ""],
+      ["Ó/ó", "HU IT ES VN"],
+      ["Ö/ö", "HU DE"],
+      ["Ő/ő", "HU long"],
+      ["Ø/ø", "DA"],
+      ["Ò/ò", "IT VN"],
+      ["Õ/õ", "VN"],
+      ["Ō/ō", "LA; ZH 1st tone"],
+      ["Ŏ/ŏ", "LA"],
+      ["Ǒ/ǒ", "ZH 3rd tone"],
+      ["Œ/œ", "LA medieval"],
+      ["Ỏ/ỏ", "VN"],
+      ["Ọ/ọ", "VN"],
+      ["Ồ/ồ", "VN"],
+      ["Ổ/ổ", "VN"],
+      ["Ỗ/ỗ", "VN"],
+      ["Ố/ố", "VN"],
+      ["Ộ/ộ", "VN"],
+      ["Ờ/ờ", "VN"],
+      ["Ở/ở", "VN"],
+      ["Ỡ/ỡ", "VN"],
+      ["Ớ/ớ", "VN"],
+      ["Ợ/ợ", "VN"],
+      ["Ο/ο", "GRC short o"],
+      ["Ό/ό", "GRC"],
+      ["Ὸ/ὸ", "GRC"],
+      ["Ὀ/ὀ", "GRC"],
+      ["Ὁ/ὁ", "GRC"],
+      ["Ω/ω", "GRC long o"],
+      ["Ώ/ώ", "GRC"],
+      ["Ὼ/ὼ", "GRC"],
+      ["Ὠ/ὠ", "GRC"],
+      ["Ὡ/ὡ", "GRC"],
+      ["ῼ/ῳ", "GRC iota subscript"],
+      ["ע", "HBO ayin (historical source of Gr omicron)"],
+      ["◌ֹ", "HBO long o"],
+      ["ओ", "SA HI o"],
+      ["◌ो", "SA HI matra o"],
+      ["औ", "SA HI au"],
+      ["◌ौ", "SA HI matra au"],
+      ["โ", "TH o"],
+      ["О/о", "RU o"]
+    ]
+  },
+  {
+    "section": "P",
+    "rows": [
+      ["P", ""],
+      ["p", ""],
+      ["Π/π", "GRC"],
+      ["Ψ/ψ", "GRC (ps)"],
+      ["פ", "HBO pe (p/f)"],
+      ["ף", "HBO final pe"],
+      ["П/п", "RU p"],
+      ["ป", "TH po pla, initial p"],
+      ["ผ", "TH pho phung, initial ph"],
+      ["พ", "TH pho phan, initial ph"],
+      ["ภ", "TH pho samphao, initial ph"]
+    ]
+  },
+  {
+    "section": "Q",
+    "rows": [
+      ["Q", ""],
+      ["q", ""],
+      ["ק", "HBO qof (q/k)"]
+    ]
+  },
+  {
+    "section": "R",
+    "rows": [
+      ["R", ""],
+      ["r", ""],
+      ["Ρ/ρ", "GRC"],
+      ["Ῥ/ῥ", "GRC (rh)"],
+      ["ר", "HBO resh"],
+      ["ऋ", "SA vocalic r"],
+      ["◌ृ", "SA matra vocalic r"],
+      ["ॠ", "SA long vocalic r"],
+      ["◌ॄ", "SA matra vocalic rr"],
+      ["Р/р", "RU r"],
+      ["ร", "TH ro rua, initial r"]
+    ]
+  },
+  {
+    "section": "S",
+    "rows": [
+      ["S", ""],
+      ["s", ""],
+      ["Σ/σ", "GRC"],
+      ["ς", "GRC final form"],
+      ["ס", "HBO samekh"],
+      ["ש", "HBO shin (sh)"],
+      ["ß", "DE sharp s (sorts as ss)"],
+      ["С/с", "RU s"],
+      ["Ш/ш", "RU sh"],
+      ["Щ/щ", "RU shch"],
+      ["ซ", "TH so so, initial s"],
+      ["ศ", "TH so sala, initial s"],
+      ["ษ", "TH so rusi, initial s"],
+      ["ส", "TH so sua, initial s"]
+    ]
+  },
+  {
+    "section": "T",
+    "rows": [
+      ["T", ""],
+      ["t", ""],
+      ["Τ/τ", "GRC"],
+      ["Θ/θ", "GRC (th)"],
+      ["ט", "HBO tet"],
+      ["ת", "HBO tav"],
+      ["צ", "HBO tsadi (ts)"],
+      ["ץ", "HBO final tsadi"],
+      ["Т/т", "RU t"],
+      ["Ц/ц", "RU t͡s"],
+      ["ฏ", "TH to patak, initial t"],
+      ["ฐ", "TH tho than, initial th"],
+      ["ฑ", "TH tho nangmontho, initial th or d (filed under T)"],
+      ["ฒ", "TH tho phuthao, initial th"],
+      ["ต", "TH to tao, initial t"],
+      ["ถ", "TH tho thung, initial th"],
+      ["ท", "TH tho thahan, initial th"],
+      ["ธ", "TH tho thong, initial th"]
+    ]
+  },
+  {
+    "section": "U",
+    "rows": [
+      ["U", ""],
+      ["u", ""],
+      ["Ú/ú", "HU IT ES VN"],
+      ["Ü/ü", "HU DE ES; ZH umlaut"],
+      ["Ű/ű", "HU long"],
+      ["Ù/ù", "IT VN"],
+      ["Ũ/ũ", "VN"],
+      ["Ū/ū", "LA; ZH 1st tone"],
+      ["Ŭ/ŭ", "LA"],
+      ["Ǔ/ǔ", "ZH 3rd tone"],
+      ["Ủ/ủ", "VN"],
+      ["Ụ/ụ", "VN"],
+      ["Ư/ư", "VN"],
+      ["Ừ/ừ", "VN"],
+      ["Ử/ử", "VN"],
+      ["Ữ/ữ", "VN"],
+      ["Ứ/ứ", "VN"],
+      ["Ự/ự", "VN"],
+      ["Υ/υ", "GRC (u/y)"],
+      ["Ύ/ύ", "GRC"],
+      ["ὺ/ὺ", "GRC"],
+      ["Ὑ/ὑ", "GRC (rough breathing only)"],
+      ["Ῠ/ῠ", "GRC short"],
+      ["Ῡ/ῡ", "GRC long"],
+      ["◌ֻ", "HBO u"],
+      ["◌ּ", "HBO dagesh; shuruk after vav"],
+      ["उ", "SA HI u"],
+      ["ऊ", "SA HI uu"],
+      ["◌ु", "SA HI matra u"],
+      ["◌ू", "SA HI matra uu"],
+      ["◌ุ", "TH u"],
+      ["◌ู", "TH uu"],
+      ["◌ึ", "TH ue"],
+      ["◌ื", "TH uee"],
+      ["Ǖ/ǖ", "ZH 1st tone"],
+      ["Ǘ/ǘ", "ZH 2nd tone"],
+      ["Ǚ/ǚ", "ZH 3rd tone"],
+      ["Ǜ/ǜ", "ZH 4th tone"],
+      ["𐎢", "PEO syllabic u"],
+      ["𒌋", "HIT phonetic u"],
+      ["У/у", "RU u"]
+    ]
+  },
+  {
+    "section": "V",
+    "rows": [
+      ["V", ""],
+      ["v", ""],
+      ["ו", "HBO vav (v/w; also o, u)"],
+      ["В/в", "RU v"]
+    ]
+  },
+  {
+    "section": "W",
+    "rows": [
+      ["W", ""],
+      ["w", ""],
+      ["ว", "TH wo waen, initial w"]
+    ]
+  },
+  {
+    "section": "X",
+    "rows": [
+      ["X", ""],
+      ["x", ""],
+      ["Ξ/ξ", "GRC (x)"]
+    ]
+  },
+  {
+    "section": "Y",
+    "rows": [
+      ["Y", ""],
+      ["y", ""],
+      ["Ы/ы", "RU y"],
+      ["ญ", "TH yo ying, initial y"],
+      ["ย", "TH yo yak, initial y"]
+    ]
+  },
+  {
+    "section": "Z",
+    "rows": [
+      ["Z", ""],
+      ["z", ""],
+      ["Ζ/ζ", "GRC (z)"],
+      ["ז", "HBO zayin"],
+      ["Ж/ж", "RU zh"],
+      ["З/з", "RU z"]
+    ]
+  },
+  {
+    "section": "Floating marks",
+    "rows": [
+      ["◌่", "TH tone: monosyllabic common"],
+      ["◌้", "TH tone: falling"],
+      ["◌๊", "TH tone: high (only on long live syllables)"],
+      ["◌๋", "TH tone: rising"],
+      ["◌ँ", "SA HI nasalization after vowel"]
+    ]
+  },
+  {
+    "section": "Russian signs",
+    "rows": [
+      ["Ъ/ъ", "RU hard sign (ʺ)"],
+      ["Ь/ь", "RU soft sign (ʹ)"]
+    ]
+  }
+]
